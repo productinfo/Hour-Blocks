@@ -41,12 +41,6 @@ struct SettingsView: View {
                         OtherSettingsView(isPresented: $viewModel.isOtherSettingsViewPresented)
                     }
                     
-                    // MARK: - Twitter Feedback
-                    SettingsCardView(title: AppStrings.Settings.feedbackTitle,
-                                     subtitle: AppStrings.Settings.feedbackSubtitle,
-                                     iconName: AppStrings.Icons.feedback,
-                                     action: viewModel.openTwitter)
-                    
                     // MARK: - Privacy Policy
                     SettingsCardView(title: AppStrings.Settings.privacyTitle,
                                      subtitle: AppStrings.Settings.privacySubtitle,

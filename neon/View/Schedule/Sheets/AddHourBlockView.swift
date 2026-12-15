@@ -76,7 +76,6 @@ struct AddHourBlockView: View {
     ///   - suggestion: The suggestion to add.
     private func addSuggestionBlock(for suggestion: Suggestion) {
         hourBlockTitle = suggestion.domain.suggestionTitle
-        viewModel.logAddedSuggestion(suggestion)
         addHourBlock()
     }
     

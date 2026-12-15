@@ -1,11 +1,3 @@
-//
-//  NewScheduleViewModel.swift
-//  Hour Blocks
-//
-//  Created by James Saeed on 01/07/2020.
-//  Copyright © 2020 James Saeed. All rights reserved.
-//
-
 import SwiftUI
 import EventKit
 import WidgetKit
@@ -17,7 +9,6 @@ class ScheduleViewModel: ObservableObject {
     
     private let dataGateway: DataGateway
     private let calendarGateway: CalendarGatewayProtocol
-    private let analyticsGateway: AnalyticsGatewayProtocol
     private let remindersGateway: RemindersGatewayProtocol
     
     /// A UserDefaults property of the total count of Hour Blocks the user has added.
@@ -41,10 +32,9 @@ class ScheduleViewModel: ObservableObject {
     ///   - analyticsGateway: The analytics gateway instance used to interface with Firebase Analytics. By default, this is set to an instance of AnalyticsGateway.
     ///   - remindersGateway: The reminders gateway instance used to interface with UNUserNotificationCenter. By default, this is set to an instance of RemindersGateway.
     ///   - currentDate: The date to be used for the Schedule. By default, this is set to today's date.
-    init(dataGateway: DataGateway = DataGateway(), calendarGateway: CalendarGatewayProtocol = CalendarGateway(), analyticsGateway: AnalyticsGatewayProtocol = AnalyticsGateway(), remindersGateway: RemindersGatewayProtocol = RemindersGateway(), currentDate: Date = Date()) {
+    init(dataGateway: DataGateway = DataGateway(), calendarGateway: CalendarGatewayProtocol = CalendarGateway(), remindersGateway: RemindersGatewayProtocol = RemindersGateway(), currentDate: Date = Date()) {
         self.dataGateway = dataGateway
         self.calendarGateway = calendarGateway
-        self.analyticsGateway = analyticsGateway
         self.remindersGateway = remindersGateway
         
         self.currentDate = currentDate
@@ -91,7 +81,6 @@ extension ScheduleViewModel {
         
         if remindersValue == 0 { remindersGateway.setReminder(for: hourBlock, with: hourBlock.title!) }
         
-        analyticsGateway.log(hourBlock: hourBlock)
         handleBlockCountEvents()
         WidgetCenter.shared.reloadTimelines(ofKind: AppPublishers.Names.scheduleWidgetTimeline)
     }

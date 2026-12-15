@@ -3,7 +3,7 @@
 	archiveVersion = 1;
 	classes = {
 	};
-	objectVersion = 52;
+	objectVersion = 54;
 	objects = {
 
 /* Begin PBXBuildFile section */
@@ -17,7 +17,6 @@
 		2304FA1F235F2F28006DA688 /* DomainsGateway.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2304FA1E235F2F28006DA688 /* DomainsGateway.swift */; };
 		2304FA3B235F39E4006DA688 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 2304FA3A235F39E4006DA688 /* LaunchScreen.storyboard */; };
 		2304FA43235F4AB4006DA688 /* HapticsGateway.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2304FA42235F4AB4006DA688 /* HapticsGateway.swift */; };
-		232ED4E0228C93A4008FC4A0 /* AnalyticsGateway.swift in Sources */ = {isa = PBXBuildFile; fileRef = 232ED4DF228C93A4008FC4A0 /* AnalyticsGateway.swift */; };
 		2336981F23818D52006ACD1E /* ActionButton.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2336981E23818D52006ACD1E /* ActionButton.swift */; };
 		2338BEBC220A7840004F288F /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2338BEBB220A7840004F288F /* AppDelegate.swift */; };
 		2338BEC4220A7840004F288F /* neon.xcdatamodeld in Sources */ = {isa = PBXBuildFile; fileRef = 2338BEC2220A7840004F288F /* neon.xcdatamodeld */; };
@@ -91,7 +90,6 @@
 		AB69CB9924E1888C00028715 /* URL+Ext.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB69CB9824E1888C00028715 /* URL+Ext.swift */; };
 		AB69CB9A24E188AC00028715 /* URL+Ext.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB69CB9824E1888C00028715 /* URL+Ext.swift */; };
 		AB6BED6324E3FDB8000A00A5 /* MockCalendarGateway.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB6BED6224E3FDB8000A00A5 /* MockCalendarGateway.swift */; };
-		AB6BED6524E41026000A00A5 /* MockAnalyticsGateway.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB6BED6424E41026000A00A5 /* MockAnalyticsGateway.swift */; };
 		AB6BED6724E41046000A00A5 /* MockRemindersGateway.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB6BED6624E41046000A00A5 /* MockRemindersGateway.swift */; };
 		AB72E0B724ACE84A004DD577 /* DataGateway.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB72E0B624ACE84A004DD577 /* DataGateway.swift */; };
 		AB72E0B924ACE86E004DD577 /* ScheduleView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB72E0B824ACE86E004DD577 /* ScheduleView.swift */; };
@@ -115,8 +113,6 @@
 		AB849E2324C8827400D27333 /* CalendarOptionsViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB849E2224C8827400D27333 /* CalendarOptionsViewModel.swift */; };
 		AB8C6FD024E6EA7C0074AD08 /* TipCardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB8C6FCF24E6EA7C0074AD08 /* TipCardView.swift */; };
 		AB8C6FD224E70D8A0074AD08 /* AppIntentVocabulary.plist in Resources */ = {isa = PBXBuildFile; fileRef = AB8C6FD124E70D8A0074AD08 /* AppIntentVocabulary.plist */; };
-		AB8F4D7B254EC69D0067DBD8 /* Amplitude in Frameworks */ = {isa = PBXBuildFile; productRef = AB8F4D7A254EC69D0067DBD8 /* Amplitude */; };
-		AB8F4D82254EC6F00067DBD8 /* Sentry in Frameworks */ = {isa = PBXBuildFile; productRef = AB8F4D81254EC6F00067DBD8 /* Sentry */; };
 		AB9040C725386B5C007D3BA6 /* NoHourBlocksView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB9040C625386B5C007D3BA6 /* NoHourBlocksView.swift */; };
 		AB9ACE5C253484FE00BDB6E7 /* icon_purple@3x.png in Resources */ = {isa = PBXBuildFile; fileRef = AB9ACE56253484FD00BDB6E7 /* icon_purple@3x.png */; };
 		AB9ACE5D253484FE00BDB6E7 /* icon_blue@3x.png in Resources */ = {isa = PBXBuildFile; fileRef = AB9ACE57253484FD00BDB6E7 /* icon_blue@3x.png */; };
@@ -239,7 +235,6 @@
 		2304FA3A235F39E4006DA688 /* LaunchScreen.storyboard */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.storyboard; path = LaunchScreen.storyboard; sourceTree = "<group>"; };
 		2304FA42235F4AB4006DA688 /* HapticsGateway.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HapticsGateway.swift; sourceTree = "<group>"; };
 		2317288D22917778007DBF8B /* Messages.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Messages.framework; path = System/Library/Frameworks/Messages.framework; sourceTree = SDKROOT; };
-		232ED4DF228C93A4008FC4A0 /* AnalyticsGateway.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AnalyticsGateway.swift; sourceTree = "<group>"; };
 		2336981E23818D52006ACD1E /* ActionButton.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ActionButton.swift; sourceTree = "<group>"; };
 		2338BEB8220A7840004F288F /* Hour Blocks.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Hour Blocks.app"; sourceTree = BUILT_PRODUCTS_DIR; };
 		2338BEBB220A7840004F288F /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
@@ -309,7 +304,6 @@
 		AB5F9A2F24AE6E6E00C4C597 /* ManageSubBlocksView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ManageSubBlocksView.swift; sourceTree = "<group>"; };
 		AB69CB9824E1888C00028715 /* URL+Ext.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "URL+Ext.swift"; sourceTree = "<group>"; };
 		AB6BED6224E3FDB8000A00A5 /* MockCalendarGateway.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MockCalendarGateway.swift; sourceTree = "<group>"; };
-		AB6BED6424E41026000A00A5 /* MockAnalyticsGateway.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MockAnalyticsGateway.swift; sourceTree = "<group>"; };
 		AB6BED6624E41046000A00A5 /* MockRemindersGateway.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MockRemindersGateway.swift; sourceTree = "<group>"; };
 		AB72E0B624ACE84A004DD577 /* DataGateway.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DataGateway.swift; sourceTree = "<group>"; };
 		AB72E0B824ACE86E004DD577 /* ScheduleView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScheduleView.swift; sourceTree = "<group>"; };
@@ -373,8 +367,6 @@
 			files = (
 				7ADE54ED23F0B898007FAE38 /* SwiftDate in Frameworks */,
 				7A4E738423A01819008036ED /* CloudKit.framework in Frameworks */,
-				AB8F4D7B254EC69D0067DBD8 /* Amplitude in Frameworks */,
-				AB8F4D82254EC6F00067DBD8 /* Sentry in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -636,7 +628,6 @@
 			isa = PBXGroup;
 			children = (
 				AB6BED6224E3FDB8000A00A5 /* MockCalendarGateway.swift */,
-				AB6BED6424E41026000A00A5 /* MockAnalyticsGateway.swift */,
 				AB6BED6624E41046000A00A5 /* MockRemindersGateway.swift */,
 			);
 			path = Service;
@@ -692,7 +683,6 @@
 				2304FA42235F4AB4006DA688 /* HapticsGateway.swift */,
 				ABC1D07E24D9DCA4001F8B6B /* RemindersGateway.swift */,
 				AB22515024DEF30600DEFD92 /* UtilGateway.swift */,
-				232ED4DF228C93A4008FC4A0 /* AnalyticsGateway.swift */,
 			);
 			path = Service;
 			sourceTree = "<group>";
@@ -834,8 +824,6 @@
 			name = "Hour Blocks";
 			packageProductDependencies = (
 				7ADE54EC23F0B898007FAE38 /* SwiftDate */,
-				AB8F4D7A254EC69D0067DBD8 /* Amplitude */,
-				AB8F4D81254EC6F00067DBD8 /* Sentry */,
 			);
 			productName = neon;
 			productReference = 2338BEB8220A7840004F288F /* Hour Blocks.app */;
@@ -973,8 +961,6 @@
 			mainGroup = 2338BEAF220A7840004F288F;
 			packageReferences = (
 				7ADE54EB23F0B898007FAE38 /* XCRemoteSwiftPackageReference "SwiftDate" */,
-				AB8F4D79254EC69D0067DBD8 /* XCRemoteSwiftPackageReference "Amplitude-iOS" */,
-				AB8F4D80254EC6F00067DBD8 /* XCRemoteSwiftPackageReference "sentry-cocoa" */,
 			);
 			productRefGroup = 2338BEB9220A7840004F288F /* Products */;
 			projectDirPath = "";
@@ -1076,7 +1062,6 @@
 				AB6BED6324E3FDB8000A00A5 /* MockCalendarGateway.swift in Sources */,
 				AB72E0BD24ACE87D004DD577 /* EmptyHourBlockView.swift in Sources */,
 				AB849E1B24C86BFF00D27333 /* SettingsViewModel.swift in Sources */,
-				232ED4E0228C93A4008FC4A0 /* AnalyticsGateway.swift in Sources */,
 				ABFC243824D029730091E3A5 /* EditToDoItemView.swift in Sources */,
 				AB72E0D124ACE9F9004DD577 /* CardLabels.swift in Sources */,
 				7A1AF6FA23F456F600425BB6 /* Suggestion.swift in Sources */,
@@ -1131,7 +1116,6 @@
 				ABAFADFD24B231C40098B823 /* ToDoListViewModel.swift in Sources */,
 				AB554EDD24BB7395006CFEBD /* ToDoItemView.swift in Sources */,
 				AB5F9A3024AE6E6E00C4C597 /* ManageSubBlocksView.swift in Sources */,
-				AB6BED6524E41026000A00A5 /* MockAnalyticsGateway.swift in Sources */,
 				2304FA43235F4AB4006DA688 /* HapticsGateway.swift in Sources */,
 				ABC63F662546CA730097702D /* AppPublishers.swift in Sources */,
 				ABFC243624D022850091E3A5 /* ToDoItemViewModel.swift in Sources */,
@@ -1362,8 +1346,7 @@
 				DEVELOPMENT_TEAM = 577WSH643L;
 				"ENABLE_HARDENED_RUNTIME[sdk=macosx*]" = YES;
 				INFOPLIST_FILE = neon/Info.plist;
-				IPHONEOS_DEPLOYMENT_TARGET = 14.0;
-				"IPHONEOS_DEPLOYMENT_TARGET[sdk=macosx*]" = 14.2;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -1372,7 +1355,10 @@
 				PRODUCT_BUNDLE_IDENTIFIER = com.evh98.neon;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				PROVISIONING_PROFILE_SPECIFIER = "";
-				SUPPORTS_MACCATALYST = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2,6";
 			};
@@ -1390,8 +1376,7 @@
 				DEVELOPMENT_TEAM = 577WSH643L;
 				"ENABLE_HARDENED_RUNTIME[sdk=macosx*]" = YES;
 				INFOPLIST_FILE = neon/Info.plist;
-				IPHONEOS_DEPLOYMENT_TARGET = 14.0;
-				"IPHONEOS_DEPLOYMENT_TARGET[sdk=macosx*]" = 14.2;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -1400,7 +1385,10 @@
 				PRODUCT_BUNDLE_IDENTIFIER = com.evh98.neon;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				PROVISIONING_PROFILE_SPECIFIER = "";
-				SUPPORTS_MACCATALYST = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2,6";
 			};
@@ -1500,8 +1488,7 @@
 				CURRENT_PROJECT_VERSION = 8;
 				DEVELOPMENT_TEAM = 577WSH643L;
 				INFOPLIST_FILE = NeonSiri/Info.plist;
-				IPHONEOS_DEPLOYMENT_TARGET = 14.0;
-				"IPHONEOS_DEPLOYMENT_TARGET[sdk=macosx*]" = 14.2;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -1527,8 +1514,7 @@
 				CURRENT_PROJECT_VERSION = 8;
 				DEVELOPMENT_TEAM = 577WSH643L;
 				INFOPLIST_FILE = NeonSiri/Info.plist;
-				IPHONEOS_DEPLOYMENT_TARGET = 14.0;
-				"IPHONEOS_DEPLOYMENT_TARGET[sdk=macosx*]" = 14.2;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -1554,18 +1540,17 @@
 				CODE_SIGN_IDENTITY = "Apple Development";
 				"CODE_SIGN_IDENTITY[sdk=macosx*]" = "Apple Development";
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 8;
+				CURRENT_PROJECT_VERSION = 1;
 				DEAD_CODE_STRIPPING = NO;
 				DEVELOPMENT_TEAM = 577WSH643L;
 				INFOPLIST_FILE = NeonWidget/Info.plist;
-				IPHONEOS_DEPLOYMENT_TARGET = 14.0;
-				"IPHONEOS_DEPLOYMENT_TARGET[sdk=macosx*]" = 14.2;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
 					"@executable_path/../../Frameworks",
 				);
-				MARKETING_VERSION = 6.2.3;
+				MARKETING_VERSION = 6.2.4;
 				PRODUCT_BUNDLE_IDENTIFIER = com.evh98.neon.NeonWidget;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				PROVISIONING_PROFILE_SPECIFIER = "";
@@ -1588,18 +1573,17 @@
 				CODE_SIGN_IDENTITY = "Apple Development";
 				"CODE_SIGN_IDENTITY[sdk=macosx*]" = "Apple Development";
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 8;
+				CURRENT_PROJECT_VERSION = 1;
 				DEAD_CODE_STRIPPING = NO;
 				DEVELOPMENT_TEAM = 577WSH643L;
 				INFOPLIST_FILE = NeonWidget/Info.plist;
-				IPHONEOS_DEPLOYMENT_TARGET = 14.0;
-				"IPHONEOS_DEPLOYMENT_TARGET[sdk=macosx*]" = 14.2;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
 					"@executable_path/../../Frameworks",
 				);
-				MARKETING_VERSION = 6.2.3;
+				MARKETING_VERSION = 6.2.4;
 				PRODUCT_BUNDLE_IDENTIFIER = com.evh98.neon.NeonWidget;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				PROVISIONING_PROFILE_SPECIFIER = "";
@@ -1677,23 +1661,7 @@
 			repositoryURL = "https://github.com/malcommac/SwiftDate";
 			requirement = {
 				kind = upToNextMajorVersion;
-				minimumVersion = 6.1.0;
-			};
-		};
-		AB8F4D79254EC69D0067DBD8 /* XCRemoteSwiftPackageReference "Amplitude-iOS" */ = {
-			isa = XCRemoteSwiftPackageReference;
-			repositoryURL = "https://github.com/amplitude/Amplitude-iOS";
-			requirement = {
-				kind = upToNextMajorVersion;
-				minimumVersion = 7.2.0;
-			};
-		};
-		AB8F4D80254EC6F00067DBD8 /* XCRemoteSwiftPackageReference "sentry-cocoa" */ = {
-			isa = XCRemoteSwiftPackageReference;
-			repositoryURL = "https://github.com/getsentry/sentry-cocoa";
-			requirement = {
-				kind = upToNextMajorVersion;
-				minimumVersion = 6.0.6;
+				minimumVersion = 7.0.0;
 			};
 		};
 /* End XCRemoteSwiftPackageReference section */
@@ -1703,16 +1671,6 @@
 			isa = XCSwiftPackageProductDependency;
 			package = 7ADE54EB23F0B898007FAE38 /* XCRemoteSwiftPackageReference "SwiftDate" */;
 			productName = SwiftDate;
-		};
-		AB8F4D7A254EC69D0067DBD8 /* Amplitude */ = {
-			isa = XCSwiftPackageProductDependency;
-			package = AB8F4D79254EC69D0067DBD8 /* XCRemoteSwiftPackageReference "Amplitude-iOS" */;
-			productName = Amplitude;
-		};
-		AB8F4D81254EC6F00067DBD8 /* Sentry */ = {
-			isa = XCSwiftPackageProductDependency;
-			package = AB8F4D80254EC6F00067DBD8 /* XCRemoteSwiftPackageReference "sentry-cocoa" */;
-			productName = Sentry;
 		};
 /* End XCSwiftPackageProductDependency section */
 

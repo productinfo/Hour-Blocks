@@ -1,11 +1,3 @@
-//
-//  NewToDoListViewModel.swift
-//  Hour Blocks
-//
-//  Created by James Saeed on 05/07/2020.
-//  Copyright © 2020 James Saeed. All rights reserved.
-//
-
 import SwiftUI
 import WidgetKit
 
@@ -13,7 +5,6 @@ import WidgetKit
 class ToDoListViewModel: ObservableObject {
     
     private let dataGateway: DataGateway
-    private let analyticsGateway: AnalyticsGatewayProtocol
     
     /// A UserDefaults property of the total count of To Do items the user has added.
     @AppStorage("totalToDoCount") private var totalToDoCount = 0
@@ -27,10 +18,8 @@ class ToDoListViewModel: ObservableObject {
     ///
     /// - Parameters:
     ///   - dataGateway: The data gateway instance used to interface with Core Data. By default, this is set to an instance of DataGateway.
-    ///   - analyticsGateway: The analytics gateway instance used to interface with Firebase Analytics. By default, this is set to an instance of AnalyticsGateway.
-    init(dataGateway: DataGateway = DataGateway(), analyticsGateway: AnalyticsGatewayProtocol = AnalyticsGateway()) {
+    init(dataGateway: DataGateway = DataGateway()) {
         self.dataGateway = dataGateway
-        self.analyticsGateway = analyticsGateway
         
         loadToDoItems()
     }
@@ -54,7 +43,6 @@ extension ToDoListViewModel {
         HapticsGateway.shared.triggerAddBlockHaptic()
         
         dataGateway.save(toDoItem: toDoItem)
-        analyticsGateway.logToDoItem()
         
         withAnimation {
             toDoItems.append(ToDoItemViewModel(for: toDoItem))
